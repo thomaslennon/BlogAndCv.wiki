@@ -1,1 +1,1 @@
-#CV and Blog WIP
+This repo will host my CV and some professional 
